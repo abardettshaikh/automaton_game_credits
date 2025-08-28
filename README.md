@@ -4,7 +4,7 @@ AUTOMATON artwork + game code + concept produced by https://abardettshaikh.githu
 
 Created in 2021 for the award of MSc Computer Science
 
-Automaton is a computer science (CS) educational tool. Learners experience gameplay where they implicitly learn the foundations of finite automata theory. Learners experience content comparable to degree level CS content. Via user study, Automaton has proven to be an extremely successful educational tool.
+Automaton is a computer science (CS) educational tool. Learners experience gameplay where they implicitly learn the foundations of finite automata theory. Learners experience content comparable to degree level CS content. Via user study, Automaton has proven to be an extremely successful educational tool, with a success rate of 98% when learners were assessed using exam style questions after playing Automaton.
 
 -------------------------------
 AUTOMATON GAME EXTERNAL CREDITS
