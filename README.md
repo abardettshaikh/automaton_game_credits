@@ -2,6 +2,8 @@
 AUTOMATON artwork + game code + concept produced by https://abardettshaikh.github.io
 ----------------------------------------------------------------------------------
 
+Created in 2021 for the award of MSc Computer Science
+
 Automaton is a computer science (CS) educational tool. Learners experience gameplay where they implicitly learn the foundations of finite automata theory. Learners experience content comparable to degree level CS content. Via user study, Automaton has proven to be an extremely successful educational tool.
 
 -------------------------------
